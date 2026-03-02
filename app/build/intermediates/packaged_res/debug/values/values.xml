@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <color name="black">#000000</color>
+    <color name="purple_40">#6750A4</color>
+    <color name="purple_80">#D0BCFF</color>
+    <color name="white">#FFFFFF</color>
+    <string name="app_name">Worker Manager</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="worker_avatar_content_description">Worker avatar</string>
+    <style name="DashCard" parent="Widget.Material3.CardView.Filled">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">120dp</item>
+        <item name="android:layout_margin">8dp</item>
+    </style>
+    <style name="DashCardText">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="Theme.WorkerManager" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/purple_40</item>
+        <item name="colorSecondary">@color/purple_80</item>
+        <item name="android:statusBarColor" ns1:targetApi="l">@color/purple_40</item>
+    </style>
+</resources>

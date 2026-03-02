@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+This is the Android Manifest file. It provides essential information about the application
+to the Android build tools, the Android operating system, and Google Play.
+It acts as the "table of contents" for the app.
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- The <application> element contains all the application-level components and settings. -->
+    <application
+        <!-- android:allowBackup="true": Allows the user to back up application data with the Android Backup Service. -->
+        android:allowBackup="true"
+        <!-- android:icon: Specifies the drawable resource to use for the application's icon. -->
+        android:icon="@mipmap/worker_image"
+        <!-- android:label: A user-readable label for the application as a whole, which appears in the app drawer. -->
+        android:label="Worker Manager"
+        <!-- android:roundIcon: Specifies a circular icon, often used on newer Android versions. -->
+        android:roundIcon="@mipmap/worker_image_round"
+        <!-- android:supportsRtl="true": Declares whether the app is willing to support right-to-left (RTL) layouts for languages like Arabic or Hebrew. -->
+        android:supportsRtl="true"
+        <!-- android:theme: A reference to a style resource that defines the default theme (colors, fonts, etc.) for all activities. -->
+        android:theme="@style/Theme.WorkerManager">
+
+        <!--
+        Each <activity> element declares an activity (a single screen in your app).
+        All activities must be declared here to be accessible by the system.
+        The ".SettingsActivity" is a shorthand for "com.example.workermanager.SettingsActivity".
+        -->
+        <activity android:name=".SettingsActivity" />
+        <activity android:name=".ReportsActivity" />
+        <activity android:name=".SalaryCalculatorActivity" />
+        <activity android:name=".AttendanceActivity" />
+        <activity android:name=".WorkersListActivity" />
+        <activity android:name=".AddWorkerActivity" />
+        <activity android:name=".LoginActivity" />
+        <activity android:name=".DashboardActivity" />
+
+        <!--
+        This activity is special because it's the main entry point of the application.
+        -->
+        <activity
+            android:name=".SplashActivity"
+            <!-- android:exported="true": This makes the activity accessible to other apps (like the Android launcher). It's required for the main activity. -->
+            android:exported="true">
+            <!-- The <intent-filter> specifies the types of intents that an activity can respond to. -->
+            <intent-filter>
+                <!-- ACTION_MAIN: Identifies this as the main entry point of the app (the starting screen). -->
+                <action android:name="android.intent.action.MAIN" />
+                <!-- CATEGORY_LAUNCHER: Means this activity's icon should be placed in the system's app launcher. -->
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+    </application>
+</manifest>

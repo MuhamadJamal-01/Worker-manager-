@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+This layout defines the header view for a NavigationView (the slide-out navigation drawer).
+It typically contains branding, like an icon and the app name.
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="176dp"
+    android:background="?attr/colorPrimary"  <!-- Sets the background to the primary color from the app's theme -->
+    android:gravity="bottom"                <!-- Aligns the content to the bottom of the layout -->
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:theme="@style/ThemeOverlay.AppCompat.Dark"> <!-- Uses a dark theme for the text to be visible on the primary color background -->
+
+    <!-- An ImageView to display the app's logo or another image. -->
+    <ImageView
+        android:layout_width="88dp"
+        android:layout_height="88dp"
+        android:contentDescription="@string/worker_avatar_content_description" <!-- Important for accessibility -->
+        android:src="@mipmap/worker_image" />
+
+    <!-- A TextView to display the name of the application. -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingTop="8dp"
+        android:text="Worker Manager"
+        android:textAppearance="@style/TextAppearance.AppCompat.Body1" />
+
+</LinearLayout>

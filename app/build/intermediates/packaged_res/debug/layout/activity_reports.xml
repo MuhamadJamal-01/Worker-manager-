@@ -1,0 +1,62 @@
+<!--
+This is the layout file for the ReportsActivity screen.
+It uses a vertical LinearLayout to arrange its children.
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- The title of the screen. -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Reports"
+        android:textSize="22sp"
+        android:textStyle="bold"/>
+
+    <!-- A horizontal LinearLayout to hold the worker and month filter spinners side-by-side. -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="12dp">
+
+        <!-- Spinner (dropdown) for filtering reports by worker. -->
+        <Spinner
+            android:id="@+id/spWorkerFilter"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"/>
+
+        <!-- Spinner (dropdown) for filtering reports by month. -->
+        <Spinner
+            android:id="@+id/spMonthFilter"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="8dp"/>
+
+    </LinearLayout>
+
+    <!-- Spinner (dropdown) for filtering reports by year. -->
+    <Spinner
+        android:id="@+id/spYearFilter"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"/>
+
+    <!--
+    The RecyclerView is used to display a long, scrollable list of salary reports.
+    The list items are populated by the ReportAdapter.
+    The layout_weight="1" makes the RecyclerView fill all available vertical space.
+    -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvReports"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="12dp"/>
+
+</LinearLayout>
